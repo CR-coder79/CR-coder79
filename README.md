@@ -1,4 +1,4 @@
-# Hi, I'm Charley 👋
+# Hi, I'm Charley 
 
 I'm studying for an MSc in Health Data Science and AI at the University of Liverpool (finishing August 2027), after a history degree at Liverpool John Moores University. I moved into data because the part of history I enjoyed most was finding the evidence behind a decision, and I want to build a career where data improves how services such as healthcare work.
 
@@ -36,6 +36,7 @@ I'm studying for an MSc in Health Data Science and AI at the University of Liver
 | [Diabetes and Long-Term Conditions](https://github.com/CR-coder79/diabetes-ltc-sql-analysis) | A population health database of synthetic patient records (Synthea), used to audit diabetes care against NICE guidelines and build a patient review worklist. |
 
 ## How I work
+
 
 Every project starts with a clear question and ends with an answer, and every script explains what I did, why, the issues I came across and how I checked the results. Each repository follows the same layout (`R/` or `src/`, `output/`, `report/`, `README.md`) and includes a full write-up.
 
