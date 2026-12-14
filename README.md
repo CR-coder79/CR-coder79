@@ -1,43 +1,47 @@
-# Hi, I'm Charley 
+# Hi, I'm Charley
 
 I'm studying for an MSc in Health Data Science and AI at the University of Liverpool (finishing August 2027), after a history degree at Liverpool John Moores University. I moved into data because the part of history I enjoyed most was finding the evidence behind a decision, and I want to build a career where data improves how services such as healthcare work.
 
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-PostgreSQL%20%7C%20SQLite-4169E1?logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-**Statistics:** survival analysis · clinical prediction models · causal inference · Bayesian hierarchical models · meta-analysis · multiple imputation
+## ⭐ Featured projects
 
-## ⭐ Featured project
+The projects I'm most proud of, each answering one real health question from start to finish.
 
-**[Predicting 5-year mortality in liver disease](https://github.com/CR-coder79/liver-disease-survival-prediction-model)** (R): a clinical prediction model developed and validated to TRIPOD standards. It includes a sample size calculation, pre-specified predictors with splines, bootstrap optimism correction and shrinkage, external validation on 106 separate patients (C-statistic 0.79, calibration slope 1.01), multiple imputation, decision curve analysis, unit tests and an automated re-run on GitHub Actions.
+| Project | What it does | Tools |
+|---|---|---|
+| [Predicting 5-Year Mortality in Liver Disease](https://github.com/CR-coder79/liver-disease-survival-prediction-model) | A clinical prediction model developed and validated to TRIPOD standards: sample size calculation, splines, bootstrap optimism correction, external validation on 106 separate patients (C-statistic 0.79, calibration slope 1.01) and decision curve analysis. | R |
+| [Does Right Heart Catheterisation Help or Harm?](https://github.com/CR-coder79/icu-catheter-causal-inference) | Causal inference on 5,735 critically ill adults: propensity score matching, inverse probability weighting, a doubly robust estimator and an E-value sensitivity analysis. | R |
+| [Are Some NHS Hospitals Really Worse?](https://github.com/CR-coder79/nhs-hospital-mortality-bayesian) | Rebuilds NHS England's SHMI funnel plot for 117 trusts and fits a Bayesian hierarchical model to rank hospitals with honest uncertainty. | Python, PyMC |
+| [ICU Outcomes Analysis](https://github.com/CR-coder79/icu-outcomes-sql-analysis) | An 11-table PostgreSQL database of real, de-identified intensive care records (MIMIC-IV demo), linking organ support and lactate to death in hospital. | SQL |
 
-## R projects
+## 🌱 Learning path
 
-| Project | What it does |
-|---------|--------------|
-| [Predicting 5-Year Mortality in Liver Disease](https://github.com/CR-coder79/liver-disease-survival-prediction-model) | Cox prediction model for primary biliary cholangitis, with bootstrap internal validation, external validation, calibration, a decision curve and a benchmark against the published Mayo risk score. |
-| [Does Right Heart Catheterisation Help or Harm?](https://github.com/CR-coder79/icu-catheter-causal-inference) | Causal inference on 5,735 critically ill adults: propensity score matching, inverse probability weighting, a doubly robust estimator, bootstrap intervals and an E-value sensitivity analysis. |
-| [Heart Failure Survival Analysis](https://github.com/CR-coder79/heart-failure-survival-analysis) | Kaplan-Meier curves and Cox regression on 299 patients, with bootstrap validation (C-index 0.71). |
+Smaller projects where I practised the basics of each language, one skill at a time, before moving on to bigger work.
 
-## Python projects
+**SQL**
+1. [SQL basics: diabetes queries](https://github.com/CR-coder79/sql-basics-diabetes-queries) - `SELECT`, `WHERE`, `GROUP BY`, `HAVING`, `CASE`, and spotting impossible zero values
+2. [SQL joins: liver clinic visits](https://github.com/CR-coder79/sql-joins-liver-clinic-visits) - `INNER` and `LEFT JOIN` across patient, visit and treatment tables
+3. [SQL window functions: lab trends](https://github.com/CR-coder79/sql-window-functions-lab-trends) - `LAG`, `RANK`, `NTILE` and rolling averages on repeated blood tests
 
-| Project | What it does |
-|---------|--------------|
-| [Are Some NHS Hospitals Really Worse?](https://github.com/CR-coder79/nhs-hospital-mortality-bayesian) | Rebuilds NHS England's SHMI funnel plot for 117 trusts and fits a Bayesian hierarchical model (PyMC) to rank hospitals with honest uncertainty. |
-| [Pneumonia on Chest X-rays: Can We Trust the AI?](https://github.com/CR-coder79/pneumonia-xray-deep-learning) | A convolutional neural network (PyTorch) for 5,856 children's chest X-rays, with calibration and Grad-CAM checks of where the model looks. |
-| [Hospital Readmission Risk Model](https://github.com/CR-coder79/hospital-readmission-risk-model) | Predicts 30-day readmissions from 100,000+ diabetic patient admissions, comparing three models on accuracy, calibration and fairness across age groups. |
-| [Premier League Prediction Model](https://github.com/CR-coder79/premier-league-prediction-model) | An Elo rating model tested on 140 matches of the current season, then used to simulate the rest of the season 10,000 times. |
-| [Potentially Hazardous Asteroid Classifier](https://github.com/CR-coder79/asteroid-hazard-classifier) | Classifies 43,222 near-Earth asteroids from NASA's database, and tests how much the models rely on closest-approach distance. |
+**Python**
+1. [Data cleaning: diabetes](https://github.com/CR-coder79/python-data-cleaning-diabetes) - finding and handling hidden missing values with pandas
+2. [Charts: health spending](https://github.com/CR-coder79/python-charts-health-spending) - matplotlib charts that tell a story about spending and life expectancy
+3. [First classifier: breast cancer](https://github.com/CR-coder79/python-first-classifier-breast-cancer) - logistic regression, a train/test split and a confusion matrix
 
-## SQL projects
+**R**
+1. [Hypothesis tests: birth weight](https://github.com/CR-coder79/r-hypothesis-tests-birth-weight) - t-tests, Mann-Whitney and chi-squared tests, with assumption checks
+2. [Regression: diabetes risk](https://github.com/CR-coder79/r-regression-diabetes-risk) - linear and logistic regression, odds ratios and model checks
 
-| Project | What it does |
-|---------|--------------|
-| [ICU Outcomes Analysis](https://github.com/CR-coder79/icu-outcomes-sql-analysis) | An 11-table PostgreSQL database of real, de-identified intensive care records (MIMIC-IV demo). Links organ support and lactate to death in hospital, and shows that a third of acute kidney injuries seen in blood tests had no diagnosis code. |
-| [Diabetes and Long-Term Conditions](https://github.com/CR-coder79/diabetes-ltc-sql-analysis) | A population health database of synthetic patient records (Synthea), used to audit diabetes care against NICE guidelines and build a patient review worklist. |
+## ⚽ Just for fun
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Premier League Prediction Model](https://github.com/CR-coder79/premier-league-prediction-model) | An Elo rating model tested on 140 matches of the current season, then used to simulate the rest of the season 10,000 times. | Python |
+| [Potentially Hazardous Asteroid Classifier](https://github.com/CR-coder79/asteroid-hazard-classifier) | Classifies 43,222 near-Earth asteroids from NASA's database, and tests how much the models rely on closest-approach distance. | Python, scikit-learn |
 
 ## How I work
 
-
-Every project starts with a clear question and ends with an answer, and every script explains what I did, why, the issues I came across and how I checked the results. Each repository follows the same layout (`R/` or `src/`, `output/`, `report/`, `README.md`) and includes a full write-up.
+Every project starts with a clear question and ends with an answer, and every script explains what I did, why, the issues I came across and how I checked the results.
 
 [LinkedIn](https://www.linkedin.com/in/charley-rigg-b64152318)
