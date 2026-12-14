@@ -4,7 +4,7 @@ I'm studying for an MSc in Health Data Science and AI at the University of Liver
 
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-PostgreSQL%20%7C%20SQLite-4169E1?logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-## ⭐ Featured projects
+##  Featured projects
 
 The projects I'm most proud of, each answering one real health question from start to finish.
 
@@ -15,7 +15,7 @@ The projects I'm most proud of, each answering one real health question from sta
 | [Are Some NHS Hospitals Really Worse?](https://github.com/CR-coder79/nhs-hospital-mortality-bayesian) | Rebuilds NHS England's SHMI funnel plot for 117 trusts and fits a Bayesian hierarchical model to rank hospitals with honest uncertainty. | Python, PyMC |
 | [ICU Outcomes Analysis](https://github.com/CR-coder79/icu-outcomes-sql-analysis) | An 11-table PostgreSQL database of real, de-identified intensive care records (MIMIC-IV demo), linking organ support and lactate to death in hospital. | SQL |
 
-## 🌱 Learning path
+##  Learning path
 
 Smaller projects where I practised the basics of each language, one skill at a time, before moving on to bigger work.
 
@@ -33,7 +33,7 @@ Smaller projects where I practised the basics of each language, one skill at a t
 1. [Hypothesis tests: birth weight](https://github.com/CR-coder79/r-hypothesis-tests-birth-weight) - t-tests, Mann-Whitney and chi-squared tests, with assumption checks
 2. [Regression: diabetes risk](https://github.com/CR-coder79/r-regression-diabetes-risk) - linear and logistic regression, odds ratios and model checks
 
-## ⚽ Just for fun
+##  Just for fun
 
 | Project | What it does | Tools |
 |---|---|---|
