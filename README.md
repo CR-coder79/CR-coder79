@@ -4,7 +4,7 @@ I'm studying for an MSc in Health Data Science and AI at the University of Liver
 
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-PostgreSQL%20%7C%20SQLite-4169E1?logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-##  Featured projects
+## Featured projects
 
 The projects I'm most proud of, each answering one real health question from start to finish.
 
@@ -15,7 +15,20 @@ The projects I'm most proud of, each answering one real health question from sta
 | [Are Some NHS Hospitals Really Worse?](https://github.com/CR-coder79/nhs-hospital-mortality-bayesian) | Rebuilds NHS England's SHMI funnel plot for 117 trusts and fits a Bayesian hierarchical model to rank hospitals with honest uncertainty. | Python, PyMC |
 | [ICU Outcomes Analysis](https://github.com/CR-coder79/icu-outcomes-sql-analysis) | An 11-table PostgreSQL database of real, de-identified intensive care records (MIMIC-IV demo), linking organ support and lactate to death in hospital. | SQL |
 
-##  Learning path
+## Business analytics
+
+Commercial analytics projects on real e-commerce and retail data, each ending in recommendations for the business.
+
+| Project | Question | Tools |
+|---|---|---|
+| [E-commerce SQL Analysis](https://github.com/CR-coder79/sql-ecommerce-analysis) | Eight business questions on 98,199 real orders: growth, top categories, regions, and why late deliveries drive bad reviews. | SQL (CTEs, window functions) |
+| [E-commerce Sales Dashboard](https://github.com/CR-coder79/ecommerce-sales-dashboard) | An interactive dashboard tracking revenue, growth, categories, regions and customer reviews. | Python, Plotly |
+| [A/B Test: New Landing Page](https://github.com/CR-coder79/ab-test-analysis) | Should the site launch its new page? A 290,584-user test with a fairness check, z-test, power analysis and logistic regression. | Python, statsmodels |
+| [Revenue Drop Investigation](https://github.com/CR-coder79/revenue-drop-investigation) | Why revenue fell 11% in one month, traced to a national strike, higher delivery charges and the World Cup. | Python, pandas |
+| [Conversion Funnel Analysis](https://github.com/CR-coder79/conversion-funnel-analysis) | Where 90,400 website visitors drop out before paying, and the March change that cut sales by three quarters. | SQL, Python |
+| [Customer Retention Cohorts](https://github.com/CR-coder79/customer-retention-cohorts) | How many customers come back after 7, 30 and 90 days, and which ones are most likely to. | Python, pandas |
+
+## Learning path
 
 Smaller projects where I practised the basics of each language, one skill at a time, before moving on to bigger work.
 
@@ -33,7 +46,7 @@ Smaller projects where I practised the basics of each language, one skill at a t
 1. [Hypothesis tests: birth weight](https://github.com/CR-coder79/r-hypothesis-tests-birth-weight) - t-tests, Mann-Whitney and chi-squared tests, with assumption checks
 2. [Regression: diabetes risk](https://github.com/CR-coder79/r-regression-diabetes-risk) - linear and logistic regression, odds ratios and model checks
 
-##  Just for fun
+## Just for fun
 
 | Project | What it does | Tools |
 |---|---|---|
